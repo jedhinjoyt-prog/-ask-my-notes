@@ -1,0 +1,210 @@
+
+/* Default Light Mode */
+body {
+  margin: 0;
+  font-family: "Segoe UI", Arial, sans-serif;
+  background: #f4f1ff;
+  transition: background 0.3s;
+}
+
+.app {
+  max-width: 760px;
+  margin: 0 auto;
+  padding: 24px;
+  height: 100vh;
+  box-sizing: border-box;
+  display: flex;
+  flex-direction: column;
+  transition: background 0.3s, color 0.3s;
+}
+
+/* Header */
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+}
+
+h1 {
+  color: #2d1f66;
+  text-align: center;
+}
+
+/* Dark Mode Toggle */
+.theme-toggle {
+  padding: 10px 14px;
+  border: none;
+  border-radius: 10px;
+  background: #5b3cc4;
+  color: white;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+.theme-toggle:hover {
+  opacity: 0.85;
+}
+
+/* Chat */
+.chat {
+  flex: 1;
+  overflow-y: auto;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  padding: 12px;
+}
+
+.hint {
+  text-align: center;
+  color: #8a84a3;
+}
+
+.msg {
+  max-width: 80%;
+  padding: 12px 16px;
+  border-radius: 16px;
+  line-height: 1.5;
+  white-space: pre-wrap;
+}
+
+.msg p {
+  margin: 0;
+}
+
+.msg.user {
+  align-self: flex-end;
+  background: #5b3cc4;
+  color: white;
+}
+
+.msg.bot {
+  align-self: flex-start;
+  background: white;
+  border: 1px solid #ddd6f5;
+}
+
+.msg small {
+  display: block;
+  margin-top: 8px;
+  color: #6e6888;
+}
+
+/* Ask Box */
+.ask-box {
+  display: flex;
+  gap: 8px;
+}
+
+.ask-box input {
+  flex: 1;
+  min-width: 0;
+  padding: 14px;
+  font-size: 16px;
+  border: 1px solid #cfc4f4;
+  border-radius: 12px;
+}
+
+.ask-box button {
+  padding: 14px 24px;
+  border: none;
+  border-radius: 12px;
+  background: #ffc94d;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+/* Clear Button */
+.ask-box .clear-btn {
+  padding: 14px 16px;
+  background: #e57373;
+  color: white;
+}
+
+.ask-box .clear-btn:hover {
+  background: #d9534f;
+}
+
+.ask-box .clear-btn:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+/* PDF Upload */
+.upload {
+  padding: 14px;
+  border-radius: 12px;
+  background: white;
+  border: 1px solid #cfc4f4;
+  cursor: pointer;
+}
+
+/* ========================= */
+/* DARK MODE */
+/* ========================= */
+
+.app.dark {
+  background: #171525;
+  color: #f5f3ff;
+}
+
+.app.dark h1 {
+  color: #e2d9ff;
+}
+
+.app.dark .chat {
+  background: #171525;
+}
+
+.app.dark .hint {
+  color: #aaa3c4;
+}
+
+.app.dark .msg.bot {
+  background: #29263b;
+  color: #f5f3ff;
+  border: 1px solid #45405d;
+}
+
+.app.dark .msg small {
+  color: #b8afd8;
+}
+
+.app.dark .ask-box input {
+  background: #29263b;
+  color: white;
+  border: 1px solid #51496d;
+}
+
+.app.dark .ask-box input::placeholder {
+  color: #aaa3c4;
+}
+
+.app.dark .upload {
+  background: #29263b;
+  color: white;
+  border: 1px solid #51496d;
+}
+
+.app.dark .theme-toggle {
+  background: #ffc94d;
+  color: #171525;
+}
+
+.app.dark .ask-box .clear-btn {
+  background: #b84c59;
+  color: white;
+}
+
+/* Smooth Transitions */
+.app,
+.app * {
+  transition: background-color 0.3s, color 0.3s, border-color 0.3s;
+}
+
+/* Disabled Buttons */
+button:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
